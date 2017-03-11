@@ -1,6 +1,9 @@
 This library will be composed of three parts:
+
 Fisrtly, it will have many questions that we have raised. 
+
 Secondly, it will be a summary of question category, including decription and examples.
+
 Thirdly, there will be a paradigm to solve these questions, including description and examples.
 
 When you add a question, you should first look at the question category and sovling paradigm that we already have in our library. Then you can raise your questions to the question library by completing 
