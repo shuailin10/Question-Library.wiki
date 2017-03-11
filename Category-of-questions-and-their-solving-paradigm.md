@@ -61,3 +61,12 @@ This kind of question is most used in our life, but actually, when you ask this 
 1. Why we get cold?
 2. Why the plant adopt this kind of structrue?
 
+# Yes or no
+## Descrition 
+This kind of question always refer to criterions.
+## Solving paradigm:
+1. Detailed description of a object.
+1.1 Detailed descrition of a criterions and judge.
+
+# Examples:
+1. Is it reasonable to adopt this kind of structure?
