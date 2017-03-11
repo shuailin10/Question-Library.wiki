@@ -41,11 +41,23 @@ Answer:
 
 3. Process of achieving your purposes
 
-3.1 Listen carefully in class and pay attention to key point that teacher emphasize in class.
+3.1. Listen carefully in class and pay attention to key point that teacher emphasize in class.
 
-3.2 Try to construct a knowledge system in your brain.
-
-....
+3.2. Try to construct a knowledge system in your brain.
 
 4. Input: Textbook and some paper if needed.
-5. ...
+
+5. External factors
+
+# Why
+## Description
+This kind of question is most used in our life, but actually, when you ask this question, you are just ask the detailed process of something or detailed description of something. Or you may ask if something conform to some criterions you have.
+## Solving paradigm:
+1. Detailed description of a object.
+1.1 Detailed descrition of a criterions and judge.
+2. Detailed description of an process.
+
+## Examples: 
+1. Why we get cold?
+2. Why the plant adopt this kind of structrue?
+
