@@ -12,10 +12,8 @@ This kind of question always initiate with "what", it mainly focus on what an ob
 2. What is the process of DNA replication?
 
 #How
-
 ## Description: 
 This kind of question always refers to how to do something. In some sense, this question is similar to "What is the detaied description of process of sovling something?" So it is reasonable to have a similar paradigm to solve it.
-
 ## Solving paradigm:
 
 1. Detailed description of a process.
